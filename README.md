@@ -6,6 +6,7 @@ The goal is to analyze sales data, identify key business insights, and build an 
 
 ---
 
+
 ## 🎯 Objectives
 - Perform Exploratory + Deep-Dive Analysis
 - Define and track business KPIs
